@@ -1,4 +1,4 @@
-The FileSystemNode provides an abstraction tree for mapping folder & file-structures. It does so by recursively getting all the nodes in a specific path downwards.
+The FileSystemNode provides an abstraction tree for mapping folder & file structures. It does so by recursively getting all the nodes in a specific path downwards.
 
 ***
 
