@@ -1,4 +1,4 @@
-The FileManager provides an API for creating backups, zipping & copying files as well as extracting them back.
+The FileManager provides an API for creating backups, zipping & copying files as well as extracting them
 
 ***
 
